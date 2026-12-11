@@ -1,0 +1,27 @@
+name: Rodar drhonestoia
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+concurrency:
+  group: drhonestoia
+  cancel-in-progress: false
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - name: Iniciar bot
+        env:
+          MC_HOST: redegamesmp.aternos.me
+          MC_VERSION: '1.21.11'
+          BOT_NAME: drhonestoia
+          MC_AUTH: offline
+          OWNERS: ${{ secrets.OWNERS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: timeout 5h50m node index.js || true
