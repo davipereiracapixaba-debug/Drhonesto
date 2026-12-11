@@ -8,6 +8,6 @@ npm install && cp .env.example .env  (edite o .env)  && npm start
 
 ## GitHub Actions
 Settings > Secrets and variables > Actions > New secret:
-- OWNERS = seu nick
-- ANTHROPIC_API_KEY = sua chave
+- OWNERS = original2010
+- ANTHROPIC_API_KEY = davi
 Depois Actions > "Rodar drhonestoia" > Run workflow.
