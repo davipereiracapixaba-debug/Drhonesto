@@ -1,0 +1,14 @@
+{
+  "name": "drhonestoia",
+  "version": "1.0.0",
+  "description": "Bot de Minecraft com IA para survival",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mineflayer": "latest",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  }
+}
