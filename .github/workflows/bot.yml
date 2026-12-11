@@ -22,6 +22,6 @@ jobs:
           MC_VERSION: '1.21.11'
           BOT_NAME: drhonestoia
           MC_AUTH: offline
-          OWNERS: ${{ secrets.OWNERS }}
+          OWNERS: original2010
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: timeout 5h50m node index.js || true
